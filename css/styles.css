@@ -87,7 +87,8 @@ button, input { font: inherit; }
 .nav[data-theme="ink"] .nav-brand {
   color: var(--offwhite);
 }
-.nav-brand svg {
+.nav-brand svg,
+.brand-nav {
   width: 28px;
   height: 28px;
   flex-shrink: 0;
@@ -359,7 +360,7 @@ button, input { font: inherit; }
   /* no will-change: avoids low-res GPU texture blur while scaling */
   box-shadow: 0 0 80px rgba(242, 182, 198, 0.25);
 }
-.mask-expand svg.mask-mark {
+.mask-expand .mask-mark {
   width: 28%;
   height: auto;
   overflow: visible;
@@ -679,3 +680,11 @@ button, input { font: inherit; }
   .logo-mark, .scroll-cue { animation: none; }
   * { scroll-behavior: auto !important; }
 }
+
+.brand-picture { display: contents; }
+.brand-nav, .brand-footer, img.logo-mark, img.mask-mark, img.mark {
+  object-fit: contain;
+  height: auto;
+}
+.brand-nav { width: 40px; height: 40px; flex-shrink: 0; }
+.brand-footer { width: 120px; margin: 0 auto 20px; }

@@ -1,0 +1,23 @@
+{
+  "name": "Haichoppler",
+  "short_name": "Haichoppler",
+  "start_url": "/haichopler-store/",
+  "scope": "/haichopler-store/",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "haichoppler-favicon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "haichoppler-favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
