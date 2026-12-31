@@ -26,5 +26,26 @@ window.HI_SOCKS = [
  {n:24,name:"Spirit Gold — Shorts",c:["#f3ead6","#d4a53a","#c21f2a"],fam:"joss paper",note:"Gold squares worn with shorts."},
  {n:25,name:"Paper Boat — Maroon",c:["#7a1a24","#d4a53a"],fam:"joss paper boats",note:"Small gold folded-paper boats on maroon."},
  {n:26,name:"Paper Boat — Night",c:["#1b1b1b","#d4a53a"],fam:"joss paper boats",note:"Gold folded-paper boats on black."},
- {n:27,name:"Paper Boat — Cream",c:["#f3ead6","#d4a53a"],fam:"joss paper boats",note:"Cream socks with gold boats, shown with folded boats."}
+ {n:27,name:"Paper Boat — Cream",c:["#f3ead6","#d4a53a"],fam:"joss paper boats",note:"Cream socks with gold boats, shown with folded boats."},
+ {n:28,name:"Paj Ntaub Band",c:["#1b1b1b","#c21f2a","#d64f8a","#2f8a4a","#e0b23a"],fam:"paj ntaub",shot:true,
+  note:"Black crew sock with repeating bands of mountain borders, snail spirals, and cross motifs.",
+  views:[
+   {src:"img/socks/sock-28.jpg",alt:"Paj Ntaub Band sock, side view"},
+   {src:"img/socks/sock-28-front.jpg",alt:"Paj Ntaub Band sock, front view"},
+   {src:"img/socks/sock-28-side.jpg",alt:"Paj Ntaub Band sock, opposite side view"}
+  ]},
+ {n:29,name:"Paj Ntaub Band — Steps",c:["#1b1b1b","#c21f2a","#d64f8a"],fam:"paj ntaub",note:"The same banded design, on the steps."},
+ {n:30,name:"Paj Ntaub Band — Street",c:["#1b1b1b","#c21f2a","#d64f8a"],fam:"paj ntaub",note:"The same banded design, on the street."},
+ {n:31,name:"Paj Ntaub Band — Skate",c:["#1b1b1b","#c21f2a","#e0b23a"],fam:"paj ntaub",note:"The same banded design, at the skatepark."},
+ {n:32,name:"Paj Ntaub Band — Table",c:["#1b1b1b","#c21f2a","#2f8a4a"],fam:"paj ntaub",note:"The same banded design, at home."},
+ {n:33,name:"Gold Argyle",c:["#f2f2f2","#d4a53a","#c21f2a"],fam:"joss paper",shot:true,
+  note:"White crew sock with gold and white octagon argyle, small red diamonds at the corners, and thin dashed lines.",
+  views:[
+   {src:"img/socks/sock-33.jpg",alt:"Gold Argyle sock, side view"},
+   {src:"img/socks/sock-33-side.jpg",alt:"Gold Argyle sock, opposite side view"}
+  ]},
+ {n:34,name:"Gold Argyle — Stairs",c:["#f2f2f2","#d4a53a","#c21f2a"],fam:"joss paper",note:"The same gold argyle design, on stone stairs."},
+ {n:35,name:"Gold Argyle — Walk",c:["#f2f2f2","#d4a53a","#c21f2a"],fam:"joss paper",note:"The same gold argyle design, on the street."},
+ {n:36,name:"Gold Argyle — Park",c:["#f2f2f2","#d4a53a","#c21f2a"],fam:"joss paper",note:"The same gold argyle design, at the park."},
+ {n:37,name:"Gold Argyle — Flat",c:["#f2f2f2","#d4a53a","#c21f2a"],fam:"joss paper",note:"Gold argyle socks laid flat with loafers and a sweater."}
 ];

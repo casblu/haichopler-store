@@ -25,6 +25,14 @@
 .sk-card img{aspect-ratio:4/5;object-fit:cover;object-position:50% 80%;width:100%;border-radius:6px;background:#eee;transition:transform .5s var(--ease)}
 .sk-card .m{overflow:hidden;border-radius:6px}
 .sk-card:hover img{transform:scale(1.03)}
+.sk-card.shot .m{background:#e8e6e1}
+.sk-card.shot img{object-fit:contain;object-position:50% 50%;background:#e8e6e1}
+.sk-card.shot:hover img{transform:none}
+.sk-views{display:flex;gap:6px;margin-top:8px}
+.sk-views button{padding:0;border:1px solid rgba(42,51,64,.2);border-radius:4px;overflow:hidden;background:#e8e6e1;cursor:pointer;width:52px;flex:0 0 52px}
+.sk-views button.on{border-color:var(--ink)}
+.sk-views img{aspect-ratio:1;object-fit:contain;object-position:50% 50%;width:100%;border-radius:0;background:#e8e6e1}
+.sk-card.shot:hover .sk-views img{transform:none}
 .sk-card h3{font-size:16px;margin:12px 0 4px;font-weight:600}
 .sk-card .f{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--pink-deep)}
 .sk-card p{font-size:14px;color:var(--muted);margin:4px 0 8px}
@@ -68,8 +76,12 @@
 <script src="js/socks.js"></script>
 <script>
 (function(){var g=document.getElementById('skg'),f=document.getElementById('skf'),fams=['All','paj ntaub','joss paper','joss paper boats'];
-function draw(k){g.innerHTML='';HI_SOCKS.filter(function(s){return k==='All'||s.fam===k}).forEach(function(s){var a=document.createElement('article');a.className='sk-card';a.id='sock-'+s.n;
-var num=('0'+s.n).slice(-2);a.innerHTML='<div class="m"><img loading="lazy" src="img/socks/sock-'+num+'.jpg" alt="'+s.name+' socks"></div><div class="f">'+s.fam+'</div><h3>'+s.name+'</h3><p>'+s.note+'</p><div class="sw">'+s.c.map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</div>';g.appendChild(a)})}
+function viewsOf(s){if(s.views&&s.views.length)return s.views;var num=('0'+s.n).slice(-2);return[{src:'img/socks/sock-'+num+'.jpg',alt:s.name+' socks'}]}
+function draw(k){g.innerHTML='';HI_SOCKS.filter(function(s){return k==='All'||s.fam===k}).forEach(function(s){var a=document.createElement('article');a.className='sk-card'+(s.shot?' shot':'');a.id='sock-'+s.n;
+var views=viewsOf(s),main=views[0];
+a.innerHTML='<div class="m"><img loading="lazy" src="'+main.src+'" alt="'+main.alt+'"></div>'+(views.length>1?'<div class="sk-views" role="tablist" aria-label="'+s.name+' views"></div>':'')+'<div class="f">'+s.fam+'</div><h3>'+s.name+'</h3><p>'+s.note+'</p><div class="sw">'+s.c.map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</div>';
+if(views.length>1){var box=a.querySelector('.sk-views'),img=a.querySelector('.m img');views.forEach(function(v,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',v.alt);if(!i)b.className='on';b.innerHTML='<img loading="lazy" src="'+v.src+'" alt="">';b.onclick=function(){img.src=v.src;img.alt=v.alt;[].forEach.call(box.children,function(x){x.className=''});b.className='on'};box.appendChild(b)})}
+g.appendChild(a)})}
 fams.forEach(function(k,i){var b=document.createElement('button');b.textContent=k==='All'?'All':k.replace(/^./,function(c){return c.toUpperCase()});if(!i)b.className='on';b.onclick=function(){[].forEach.call(f.children,function(x){x.className=''});b.className='on';draw(k)};f.appendChild(b)});draw('All')})();
 </script>
 </body></html>

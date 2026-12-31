@@ -12,7 +12,7 @@ Updated: 2026-11-05 · Owner: Armuro + Haichoppler bot · Design gate: Txai
 | Elephant Foot Deck (Skateboards) | Coming soon · store card, price TBD | Same skate RFQ | One entry in `js/decks.js` |
 | Snail Shell Deck (Skateboards) | Coming soon · store card, price TBD | Same skate RFQ | One entry in `js/decks.js` |
 | Ram's Head Deck (Skateboards) | Coming soon · store card, price TBD | Same skate RFQ | One entry in `js/decks.js` |
-| Textile tube socks | Lookbook live (`socks.html`, 27 concept photos, filters, swatches) · US shortlist + draft RFQ ready | Txai pick maker + approve send (`RFQ-TUBE-SOCKS.md`); prefer Sock Club first | Paj ntaub pattern accuracy; Spirit Gold / Paper Boat community release call |
+| Textile tube socks | Lookbook live (`socks.html`, 37 cards, filters, swatches) · US shortlist + draft RFQ ready | Txai pick maker + approve send (`RFQ-TUBE-SOCKS.md`); prefer Sock Club first | Paj ntaub pattern accuracy; Spirit Gold / Paper Boat community release call |
 | Christmas sweaters/sweatshirts | Coming soon · Found Surface draft RFQ ready | Txai approve Found Surface send / Studio account (`RFQ-FOUND-SURFACE-XMAS.md`) | Jacquard / embroidery art |
 | Story scarves (store: shared **Scarves** card) | Coming soon · shared scarf RFQ ready | Txai approve partner pick + send (`RFQ-SCARVES.md`) | Story art + layout |
 | Family-tree scarves (store: shared **Scarves** card) | Coming soon · same RFQ as story | Same as story scarves (`RFQ-SCARVES.md`) | Family-tree visual system |
@@ -33,4 +33,6 @@ Draft pack (local + repo):
 **Store photos (2026-10-26):** Pulled from Txai’s Drive / local design mirrors — sticker book cover, clothing sticker sheet, BawPaw mockup, skate deck art, paj ntaub textures for ornaments/scarves/socks/christmas/skirts refs. Bronze funeral bowl + women’s beanies use SVG pattern placeholders (no finished photos in Drive). Not final sample photography.
 
 **2026-11-04:** Socks lookbook page shipped (27 concept renders, pattern names, color swatches, family filters). Still Coming soon / no preorder.
+**2026-12-31:** Added Paj Ntaub Band to the socks lookbook (three concept views: side, front, opposite side). Still Coming soon / no preorder.
+**2026-12-31:** Added Gold Argyle, plus lifestyle cards for Paj Ntaub Band and Gold Argyle. Still Coming soon / no preorder.
 **2026-11-05 ops:** Tracker synced to socks lookbook. Top outbound bottleneck unchanged: BawPaw Ball RFQ #1 True Cornhole awaiting Txai send yes.
